@@ -1,0 +1,35 @@
+{
+  "generator": "JOCKEY EYE Colab × Blender 4.x Asset Factory",
+  "blender_version": "4.2.3 LTS",
+  "quality": "ULTRA",
+  "build_seconds": 328.9,
+  "models": {
+    "goal_tower": "assets/models/goal_tower.glb",
+    "grandstand": "assets/models/grandstand.glb",
+    "jumbotron": "assets/models/jumbotron.glb",
+    "light_tower": "assets/models/light_tower.glb",
+    "paddock_ring": "assets/models/paddock_ring.glb",
+    "racing_tack": "assets/models/racing_tack.glb",
+    "stadium_trees": "assets/models/stadium_trees.glb",
+    "starting_gate": "assets/models/starting_gate.glb"
+  },
+  "horse_pbr": {
+    "horse_ao": "assets/horse_pbr/horse_ao.png",
+    "horse_cavity": "assets/horse_pbr/horse_cavity.png",
+    "horse_normal": "assets/horse_pbr/horse_normal.png",
+    "horse_roughness": "assets/horse_pbr/horse_roughness.png"
+  },
+  "textures": {
+    "dirt_albedo": "assets/textures/dirt_albedo.png",
+    "dirt_normal": "assets/textures/dirt_normal.png",
+    "dirt_roughness": "assets/textures/dirt_roughness.png",
+    "turf_albedo": "assets/textures/turf_albedo.png",
+    "turf_normal": "assets/textures/turf_normal.png",
+    "turf_roughness": "assets/textures/turf_roughness.png"
+  },
+  "hdri": {
+    "sky_day": "assets/hdri/sky_day.png",
+    "sky_evening": "assets/hdri/sky_evening.png",
+    "sky_night": "assets/hdri/sky_night.png"
+  }
+}
